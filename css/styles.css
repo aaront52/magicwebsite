@@ -173,8 +173,9 @@ p + p { margin-top: 1.15em; }
   font-family: var(--font-display); font-style: italic; font-size: clamp(1.4rem, 3vw, 2.1rem);
   color: var(--gray-300); margin: 1.2rem 0 2.8rem;
 }
-.hero__role:has(+ .hero__location) { margin-bottom: 0; }
-.hero__location { margin-top: -.35rem; }
+.hero__dot { margin: 0 .45em; }
+.nowrap { white-space: nowrap; }
+@media (max-width: 640px) { .hero__role { font-size: clamp(1rem, 4.6vw, 1.4rem); } }
 .hero__scroll {
   position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%);
   font-size: .68rem; letter-spacing: .3em; text-transform: uppercase; color: var(--gray-500);
